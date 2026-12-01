@@ -12,7 +12,7 @@ Focus → short break → focus → … → long break, then it starts again. Ea
 ![Focus, break, repeat](images/cycle.png)
 
 ## Presets
-Pick **Classic 25/5**, **Long 50/10**, **Deep work 90/20** or **52/17** in the settings, or set your own lengths. The **Pomodoro Preset** action (in the action list) shows what it starts (for example *50:00* with a *50/10* tag): press it to switch to that preset and start a focus session. While its preset is in use, the tag lights up and the key starts and pauses.
+Pick **Classic 25/5**, **Long 50/10**, **Deep work 90/20** or **52/17** in the settings, or set your own lengths. Every key and dial follows the preset you pick.
 
 ![Presets](images/presets.png)
 
@@ -37,10 +37,9 @@ The touch strip shows the phase, big rolling digits, the clock time the session 
 ![Touch strip on the Stream Deck +](images/touch-strip.png)
 
 ## Actions
-The plugin has three actions in the Stream Deck action list:
+The plugin has two actions in the Stream Deck action list:
 - **Pomodoro Timer**: the timer, on keys and on the Stream Deck + dial
-- **Statistics**: your last 7 days, today and streak (see below)
-- **Pomodoro Preset**: starts a preset (see above)
+- **Statistics**: your last 7 days, today and streak, on keys and on the Stream Deck + dial (see below)
 
 ## Keys
 In a Pomodoro Timer key's settings, choose what a press does:
@@ -61,7 +60,7 @@ Every key and dial shows the same timer, so a start key on one page and a skip k
 ![Warning, chime and notification](images/never-miss.png)
 
 ## Statistics
-Every finished focus session is counted with its minutes. Drag the **Statistics** action from the action list onto a key: it shows bars for the last 7 days with your daily goal line, and a press switches to today, the last 7 days and your streak. The settings show today, the last 7 days and your streak (days in a row with at least one focus session). Today's count turns gold when you reach your daily goal.
+Every finished focus session is counted with its minutes. Drag the **Statistics** action from the action list onto a key or a dial: it shows bars for the last 7 days with your daily goal line. Press the key (or turn, press or tap the dial) to switch to today, the last 7 days and your streak. The settings show today, the last 7 days and your streak (days in a row with at least one focus session). Today's count turns gold when you reach your daily goal.
 
 ![Statistics](images/stats.png)
 
@@ -99,7 +98,7 @@ No account, no internet connection, no administrator rights. No data leaves your
 ## Release notes
 
 ### 1.0.0
-- First release: Pomodoro timer with focus, short break and long break (after every N focus sessions); presets (Classic 25/5, Long 50/10, Deep work 90/20, 52/17) and a Pomodoro Preset action that starts one; last-minute warning with an optional soft sound; Windows notification at the end of each phase; Statistics action (last 7 days, today, streak); countdown ring, rolling digits, seconds comet and session dots at 30 frames a second; Stream Deck + dial to set and change the time, start, pause and skip; keys for start / pause, skip, reset and add minutes; chime at the end of each phase (Bell, Chime, Digital) with volume; daily goal and today's count; the timer keeps running after a restart.
+- First release: Pomodoro timer with focus, short break and long break (after every N focus sessions); presets (Classic 25/5, Long 50/10, Deep work 90/20, 52/17) in the settings; last-minute warning with an optional soft sound; Windows notification at the end of each phase; Statistics action for keys and the dial (last 7 days, today, streak); countdown ring, rolling digits, seconds comet and session dots at 30 frames a second; Stream Deck + dial to set and change the time, start, pause and skip; keys for start / pause, skip, reset and add minutes; chime at the end of each phase (Bell, Chime, Digital) with volume; daily goal and today's count; the timer keeps running after a restart.
 
 ## Support
 Open an issue on this page.

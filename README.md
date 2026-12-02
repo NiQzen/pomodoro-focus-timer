@@ -11,6 +11,11 @@ Focus → short break → focus → … → long break, then it starts again. Ea
 
 ![Focus, break, repeat](images/cycle.png)
 
+## Several timers
+Every key and dial picks **Timer A, B, C or D** in its settings. Keys and dials on the same timer share one countdown; each timer has its own **name** (for example *Work*, *Study* or *Tea*), its own lengths and auto-start settings, and runs on its own. The name shows on the key, on the touch strip and in the notification ("Study: Focus session done"). Sound, notifications, the last-minute warning, the daily goal and the statistics are shared.
+
+![Several timers](images/timers.png)
+
 ## Presets
 Pick **Classic 25/5**, **Long 50/10**, **Deep work 90/20** or **52/17** in the settings, or set your own lengths. Every key and dial follows the preset you pick.
 
@@ -48,7 +53,7 @@ In a Pomodoro Timer key's settings, choose what a press does:
 - **Reset this session** (hold to start over)
 - **Add minutes** (1 to 30)
 
-Every key and dial shows the same timer, so a start key on one page and a skip key on another always agree.
+Keys and dials on the same timer always agree, so a start key on one page and a skip key on another control the same countdown.
 
 ![Keys](images/keys.png)
 
@@ -60,14 +65,16 @@ Every key and dial shows the same timer, so a start key on one page and a skip k
 ![Warning, chime and notification](images/never-miss.png)
 
 ## Statistics
-Every finished focus session is counted with its minutes. Drag the **Statistics** action from the action list onto a key or a dial: it shows bars for the last 7 days with your daily goal line. Press the key (or turn, press or tap the dial) to switch to today, the last 7 days and your streak. The settings show today, the last 7 days and your streak (days in a row with at least one focus session). Today's count turns gold when you reach your daily goal.
+Every finished focus session is counted with its minutes. Drag the **Statistics** action from the action list onto a key or a dial: it shows bars for the last 7 days with your daily goal line. Press the key to switch to today, the last 7 days and your streak. On a dial, turn to go day by day (up to 120 days back): the day you land on is lit and its sessions and minutes show on the left, and the row of bars slides along like a mixer. Press the dial or tap the strip for the totals; the views slide into each other. The settings show today, the last 7 days and your streak (days in a row with at least one focus session). Today's count turns gold when you reach your daily goal.
 
 ![Statistics](images/stats.png)
 
 ## Settings
-These are shared by all keys and dials:
+Each timer (A–D) has its own name, preset, lengths and auto-start settings. The rest is shared by all timers.
 | Setting | Default |
 |---|---|
+| Timer | A (each key or dial) |
+| Name | none (per timer) |
 | Preset | Classic 25/5 |
 | Focus | 25 min |
 | Short break | 5 min |
@@ -85,7 +92,7 @@ These are shared by all keys and dials:
 The settings also show today, the last 7 days and your streak, with buttons to reset today's count or clear the history.
 
 ## Keeps running
-The timer runs on the clock and is saved, so it keeps going when Stream Deck or the PC restarts. If a session ended while Stream Deck was closed, the timer moves on to the next phase.
+Every timer runs on the clock and is saved, so it keeps going when Stream Deck or the PC restarts. If a session ended while Stream Deck was closed, that timer moves on to the next phase.
 
 ![Every Stream Deck](images/every-deck.png)
 
@@ -98,7 +105,7 @@ No account, no internet connection, no administrator rights. No data leaves your
 ## Release notes
 
 ### 1.0.0
-- First release: Pomodoro timer with focus, short break and long break (after every N focus sessions); presets (Classic 25/5, Long 50/10, Deep work 90/20, 52/17) in the settings; last-minute warning with an optional soft sound; Windows notification at the end of each phase; Statistics action for keys and the dial (last 7 days, today, streak); countdown ring, rolling digits, seconds comet and session dots at 30 frames a second; Stream Deck + dial to set and change the time, start, pause and skip; keys for start / pause, skip, reset and add minutes; chime at the end of each phase (Bell, Chime, Digital) with volume; daily goal and today's count; the timer keeps running after a restart.
+- First release: up to four independent timers (A–D) with their own names and lengths; Pomodoro timer with focus, short break and long break (after every N focus sessions); presets (Classic 25/5, Long 50/10, Deep work 90/20, 52/17) in the settings; last-minute warning with an optional soft sound; Windows notification at the end of each phase; Statistics action for keys and the dial (last 7 days, today, streak); countdown ring, rolling digits, seconds comet and session dots at 30 frames a second; Stream Deck + dial to set and change the time, start, pause and skip; keys for start / pause, skip, reset and add minutes; chime at the end of each phase (Bell, Chime, Digital) with volume; daily goal and today's count; the timer keeps running after a restart.
 
 ## Support
 Open an issue on this page.

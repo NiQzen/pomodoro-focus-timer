@@ -97,7 +97,7 @@ Every timer runs on the clock and is saved, so it keeps going when Stream Deck o
 ![Every Stream Deck](images/every-deck.png)
 
 ## Requirements
-- Windows 10 / 11, Stream Deck 6.9 or later
+- Windows 10 / 11, Stream Deck 7.1 or later
 - Any Stream Deck for keys; Stream Deck + for the dial and touch strip
 
 No account, no internet connection, no administrator rights. No data leaves your computer. The chime is played with Windows' own sound player, and notifications use Windows' own notification system.

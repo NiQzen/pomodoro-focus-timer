@@ -1,0 +1,53 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "Name": "{{NAME}}",
+  "Version": "{{VERSION}}",
+  "Author": "NiQzen",
+  "URL": "{{URL}}",
+  "Description": "{{DESCRIPTION}}",
+  "Icon": "imgs/plugin-icon",
+  "Category": "{{NAME}}",
+  "CategoryIcon": "imgs/category-icon",
+  "CodePath": "bin/plugin.js",
+  "Nodejs": { "Version": "24" },
+  "SDKVersion": 3,
+  "Software": { "MinimumVersion": "7.1" },
+  "OS": [{ "Platform": "windows", "MinimumVersion": "10" }],
+  "UUID": "{{UUID}}",
+  "Actions": [
+    {
+      "Name": "Pomodoro Timer",
+      "UUID": "{{UUID}}.timer",
+      "Icon": "imgs/actions/timer",
+      "Tooltip": "Focus sessions and breaks with a live countdown ring. Press: start / pause. Hold: reset. On a dial: turn to change the time, touch to skip to the next phase.",
+      "Controllers": ["Keypad", "Encoder"],
+      "DisableAutomaticStates": true,
+      "UserTitleEnabled": false,
+      "Encoder": {
+        "layout": "layouts/strip.json",
+        "Icon": "imgs/actions/timer",
+        "StackColor": "#FF5B4F",
+        "TriggerDescription": { "Rotate": "Change the time", "Push": "Start / pause, hold: reset", "Touch": "Skip to next, hold: start over" }
+      },
+      "PropertyInspectorPath": "ui/inspector.html",
+      "States": [{ "Image": "imgs/keys/timer" }]
+    },
+    {
+      "Name": "Statistics",
+      "UUID": "{{UUID}}.stats",
+      "Icon": "imgs/actions/stats",
+      "Tooltip": "Your finished focus sessions: bars for the last 7 days with your daily goal line. Press for today, the last 7 days and your streak. On a dial, turn to go day by day.",
+      "Controllers": ["Keypad", "Encoder"],
+      "DisableAutomaticStates": true,
+      "UserTitleEnabled": false,
+      "Encoder": {
+        "layout": "layouts/strip.json",
+        "Icon": "imgs/actions/stats",
+        "StackColor": "#FF5B4F",
+        "TriggerDescription": { "Rotate": "Day by day", "Push": "Totals", "Touch": "Totals" }
+      },
+      "PropertyInspectorPath": "ui/inspector.html",
+      "States": [{ "Image": "imgs/keys/stats" }]
+    }
+  ]
+}

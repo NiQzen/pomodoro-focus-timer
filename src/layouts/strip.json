@@ -1,0 +1,8 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/layout.json",
+  "id": "com.niqzen.pomodoro.strip",
+  "items": [
+    { "key": "bg", "type": "pixmap", "rect": [0, 0, 200, 100], "zOrder": 0 },
+    { "key": "canvas", "type": "pixmap", "rect": [0, 0, 200, 100], "zOrder": 1 }
+  ]
+}

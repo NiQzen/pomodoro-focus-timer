@@ -1,0 +1,18 @@
+# Built by build.ps1
+dist/
+*.streamDeckPlugin
+
+# Local only: old store material and the former README-only repository
+/github-page/
+/maker-console/
+/store-images/
+/store-listing.md
+/logo-options/
+/tools/store/
+/build/
+
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+*.log
